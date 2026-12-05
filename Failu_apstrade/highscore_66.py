@@ -30,22 +30,22 @@ def paradi_top() -> None:
         print("Nav rezultātu, ko parādīt.")
         return
 
-    ## Sakārto rezultātus dilstošā secībā
+    # Sakārto rezultātus dilstošā secībā
     rezultati.sort(key=lambda x: x[1], reverse=True)
 
-    ## Izdrukā TOP 5
+    # Izdrukā TOP 5
     print("\n--- TOP 5 SPĒLĒTĀJI ---")
 
     for vieta, (vards, punkti) in enumerate(rezultati[:5], 1):
         print(f"{vieta}. {vards} – {punkti} punkti")
 
-    ## Aprēķina vidējo punktu skaitu
+    # Aprēķina vidējo punktu skaitu
     videjais = sum(punkti for vards, punkti in rezultati) / len(rezultati)
 
-    ## Atrod labāko rezultātu
+    # Atrod labāko rezultātu
     labakais = rezultati[0][1]
 
-    ## Izdrukā statistiku
+    # Izdrukā statistiku
     print("\n--- SPĒLES STATISTIKA ---")
     print(f"Kopējais spēļu skaits: {len(rezultati)}")
     print(f"Vidējais punktu skaits: {videjais:.1f}")
