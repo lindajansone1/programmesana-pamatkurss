@@ -1,0 +1,52 @@
+[
+    {
+        "teksts": "Cik ir 2 + 2?",
+        "varianti": ["3", "4", "5"],
+        "pareizais": 1
+    },
+    {
+        "teksts": "Kāda ir Latvijas galvaspilsēta?",
+        "varianti": ["Liepāja", "Daugavpils", "Rīga"],
+        "pareizais": 2
+    },
+    {
+        "teksts": "Cik dienu ir nedēļā?",
+        "varianti": ["5", "7", "10"],
+        "pareizais": 1
+    },
+    {
+        "teksts": "Kura planēta ir vistuvāk Saulei?",
+        "varianti": ["Merkurs", "Marss", "Zeme"],
+        "pareizais": 0
+    },
+    {
+        "teksts": "Kādā krāsā ir debesis skaidrā dienā?",
+        "varianti": ["Zaļā", "Zilā", "Sarkanā"],
+        "pareizais": 1
+    },
+    {
+        "teksts": "Cik mēnešu ir gadā?",
+        "varianti": ["10", "11", "12"],
+        "pareizais": 2
+    },
+    {
+        "teksts": "Kurš dzīvnieks ir pazīstams kā cilvēka labākais draugs?",
+        "varianti": ["Kaķis", "Suns", "Zirgs"],
+        "pareizais": 1
+    },
+    {
+        "teksts": "Kāds ir ūdens ķīmiskais apzīmējums?",
+        "varianti": ["CO2", "O2", "H2O"],
+        "pareizais": 2
+    },
+    {
+        "teksts": "Cik ir 5 × 3?",
+        "varianti": ["15", "10", "20"],
+        "pareizais": 0
+    },
+    {
+        "teksts": "Kurā kontinentā atrodas Latvija?",
+        "varianti": ["Āzijā", "Eiropā", "Āfrikā"],
+        "pareizais": 1
+    }
+]
