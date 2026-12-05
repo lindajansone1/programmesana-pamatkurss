@@ -18,6 +18,7 @@ visi_id = []
 for rinda in rindas:
     visi_id.append(rinda["id"])
 
+
 ## Pārbauda, vai katras izvēles mērķis eksistē
 for rinda in rindas:
     if rinda["merkis_a"] not in visi_id:

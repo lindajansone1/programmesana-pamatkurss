@@ -24,7 +24,6 @@ for rinda in rindas:
 ## Pārbauda int() un strip() darbību
 print(int(" 2 "), " 2 " == "2")
 
-
 ## 2. UZDEVUMS – Izveido vārdnīcu pēc ID
 
 ## Izveido tukšu vārdnīcu

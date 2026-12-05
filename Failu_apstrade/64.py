@@ -55,4 +55,5 @@ top = top[:5]
 with open("Failu_apstrade/64_scores.json", "w", encoding="utf-8") as f:
     json.dump(top, f, indent=4)
 
+
 ## Secinājums: Ja sarakstā ir tikai trīs ieraksti, top[:5] paņems visus trīs. Kļūda neradīsies, jo Python paņem tik elementu, cik sarakstā ir pieejami.

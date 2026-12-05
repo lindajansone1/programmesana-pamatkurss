@@ -72,6 +72,7 @@ print(f"Lielākās lokācijas īpatsvars: {procenti:.1f}%")
 ## Secinājums: Mežs ir populārākā lokācija, jo tajā ir 15 no 26 gadījumiem jeb 57.7%.
 ## Ieteikums:Vajadzētu padarīt pārējās lokācijas interesantākas, lai spēlētāji izvēlētos arī citas vietas.
 
+
 ## Sakārto lokācijas pēc skaita no lielākā uz mazāko
 sakartota_statistika = sorted(statistika.items(), key=lambda x: x[1], reverse=True)
 
