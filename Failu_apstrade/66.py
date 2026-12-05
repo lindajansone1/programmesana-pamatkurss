@@ -3,7 +3,6 @@ from data_66 import ielade_jautajumus
 from spele_66 import spele_quiz
 from highscore_66 import saglaba, paradi_top
 
-
 ## Ielādē jautājumus
 jautajumi = ielade_jautajumus()
 

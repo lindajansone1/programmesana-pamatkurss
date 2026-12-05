@@ -1,7 +1,6 @@
 ## Importē random bibliotēku
 import random
 
-
 ## Spēles funkcija
 def spele_quiz(jautajumi: list, vards: str) -> int:
     ## Izvēlas 5 nejaušus jautājumus
